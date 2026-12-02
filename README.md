@@ -107,7 +107,7 @@ For Windows:
 ### 5. Install Dependencies
 
 ```bash
-pip install selenium pytest
+pip install selenium pytest selenium-pagefactory
 ```
 
 If a `requirements.txt` file is available:
